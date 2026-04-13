@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<link rel="stylesheet" href="NBA.css">
+<body>
+  <header> <h1>NBA EXPLORER</h1>  
+  </header>
+  <!--game info and team score and date-->
+  <div id="search">
+  <input type="text" id="search-input" placeholder="Search team or player">
+  <button id="search-btn">Search</button>
+</div>
+
+  <div id="games">
+    
+    <h2 id="titleGame">Games</h2>
+
+    <div id="displayTeams">
+      <div id="teams"></div>
+    <p id="score"></p>
+    <p id="date"> </p>
+  </div>
+    
+  </div>
+  
+  <!--player lists-->
+  <div id="players">
+   
+    <h2>Players</h2>
+    <ul id="player-list">
+     
+    </ul>
+  </div>
+  <script src="NBA.js"></script>
+</body>
+</html>
